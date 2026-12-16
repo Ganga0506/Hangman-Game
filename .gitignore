@@ -22,3 +22,6 @@ htmlcov/
 
 # macOS metadata
 .DS_Store
+
+# Instructor reference
+/cursor_transcript.md
