@@ -4,10 +4,10 @@ This plan covers the browser game described in [Specification.md](Specification.
 
 ## Phase 1 — Word lists and Python engine
 
-- [ ] Create and populate `words/easy.txt`, `words/medium.txt`, and `words/hard.txt` with one word per line. Load each list and select a random word from the requested difficulty.
-- [ ] Build the engine in plain Python so it runs independently of Flask and the browser. Track the secret word, masked pattern, guessed letters, incorrect letters, remaining guesses, and game status.
-- [ ] Reveal every occurrence of a correct letter. Win when all positions are revealed. Lose on the sixth distinct incorrect guess. Provide a public state representation for the API.
-- [ ] Unit-test word loading and selection for all three difficulties. With known test words, check repeated letters, invalid and duplicate input, wins, losses, terminal guesses, and answer disclosure.
+- [x] Create and populate `words/easy.txt`, `words/medium.txt`, and `words/hard.txt` with one word per line. Load each list and select a random word from the requested difficulty.
+- [x] Build the engine in plain Python so it runs independently of Flask and the browser. Track the secret word, masked pattern, guessed letters, incorrect letters, remaining guesses, and game status.
+- [x] Reveal every occurrence of a correct letter. Win when all positions are revealed. Lose on the sixth distinct incorrect guess. Provide a public state representation for the API.
+- [x] Unit-test word loading and selection for all three difficulties. With known test words, check repeated letters, invalid and duplicate input, wins, losses, terminal guesses, and answer disclosure.
 
 ## Phase 2 — Flask REST API
 
