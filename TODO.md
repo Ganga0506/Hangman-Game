@@ -24,8 +24,8 @@ This plan covers the browser game described in [Specification.md](Specification.
 
 ## Phase 4 — Local setup and README
 
-- [ ] List dependencies and write README instructions for creating a virtual environment, installing packages, starting Flask, opening the game, and running the tests.
-- [ ] Follow the README from a clean checkout, play a local game, and run the engine, API, and browser tests.
+- [x] List dependencies and write README instructions for creating a virtual environment, installing packages, starting Flask, opening the game, and running the tests.
+- [x] Follow the README from a clean checkout, play a local game, and run the engine, API, and browser tests.
 
 ## Phase 5 — Render deployment
 
