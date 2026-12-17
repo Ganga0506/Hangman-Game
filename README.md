@@ -1,5 +1,7 @@
 # Hangman
 
+[Play Hangman on Render](https://hangman-game-q8pt.onrender.com/)
+
 Play Hangman in a browser against a Flask server. Choose Easy, Medium, or Hard, then click letters or type them. A correct guess reveals every matching position. Each distinct miss adds one part to the drawing. Reveal the word before the sixth miss to win.
 
 ## Run locally
@@ -108,6 +110,8 @@ npm test
 The Python suite checks word selection, game rules, and the API. The browser suite plays through a win and loss with a fixed test word, checks mouse, keyboard, and emulated phone input, and exercises request failures and recovery.
 
 ## Render web service settings
+
+On the free tier, Render puts the service to sleep after 15 minutes without traffic. The first visit afterward can take about a minute to wake it. Games are stored in process memory, so after the service wakes, select **New Game** to start again. [Render free-tier details](https://render.com/docs/free#spinning-down-on-idle)
 
 | Setting | Value |
 | --- | --- |

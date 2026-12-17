@@ -29,8 +29,8 @@ This plan covers the browser game described in [Specification.md](Specification.
 
 ## Phase 5 — Render deployment
 
-- [ ] Deploy the Flask app and browser assets together as a Render web service. Configure dependency installation and a production server that listens on the assigned port.
-- [ ] Open the public HTTPS URL, play a game, and verify all three API routes on the deployed service. Add the verified URL to the README.
+- [x] Deploy the Flask app and browser assets together as a Render web service. Configure dependency installation and a production server that listens on the assigned port.
+- [x] Open the public HTTPS URL, play a game, and verify all three API routes on the deployed service. Add the verified URL to the README.
 
 ## Approved decisions
 
