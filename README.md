@@ -27,7 +27,7 @@ Leave the server running and open [the game on port 5001](http://127.0.0.1:5001/
 | `static/` | HTML page, stylesheet, and JavaScript client that calls the REST API |
 | `tests/test_game.py`, `tests/test_api.py` | Engine and API tests using pytest |
 | `tests/browser.test.mjs` | Browser tests using Node.js, Playwright, and Chrome |
-| `requirements.txt` | Python dependencies for running Flask and pytest |
+| `requirements.txt` | Python dependencies for Flask, Gunicorn, and pytest |
 | `package.json`, `package-lock.json` | Browser test command and locked JavaScript dependencies |
 | `Specification.md`, `TODO.md` | Assignment specification and approved browser-game plan |
 
@@ -106,6 +106,20 @@ npm test
 ```
 
 The Python suite checks word selection, game rules, and the API. The browser suite plays through a win and loss with a fixed test word, checks mouse, keyboard, and emulated phone input, and exercises request failures and recovery.
+
+## Render web service settings
+
+| Setting | Value |
+| --- | --- |
+| Service type and language | Web Service, Python 3 |
+| Repository and branch | `Ganga0506/Hangman-Game`, `main` |
+| Root directory | Leave blank to use the repository root |
+| Python version | `3.13.1` from the root `.python-version` file |
+| Build command | `pip install -r requirements.txt` |
+| Start command | `gunicorn --bind 0.0.0.0:$PORT --workers 1 server:app` |
+| Instances | 1 |
+
+Use Render’s assigned `PORT`. Keep one instance and one worker so all requests reach the process holding the games. The Flask app also serves the browser files directly. See [Render’s Flask guide](https://render.com/docs/deploy-flask) and [Python version settings](https://render.com/docs/python-version).
 
 ## Known limitations
 

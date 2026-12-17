@@ -70,3 +70,6 @@ def create_app():
         return {"game_id": game_id, **state}
 
     return app
+
+
+app = create_app()
