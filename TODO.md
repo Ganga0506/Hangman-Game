@@ -11,9 +11,9 @@ This plan covers the browser game described in [Specification.md](Specification.
 
 ## Phase 2 — Flask REST API
 
-- [ ] Implement `POST /api/games` to validate difficulty, select the word on the server, assign a unique ID, and return the initial state.
-- [ ] Implement `GET /api/games/{game_id}` to read state and `POST /api/games/{game_id}/guess` to submit a letter to the engine. Return JSON for successes and errors.
-- [ ] Use Flask's test client to play through a win and a loss. Verify status codes, field names, unchanged state after rejected requests, unknown IDs, isolation between games, and absence of the answer from active-game responses.
+- [x] Implement `POST /api/games` to validate difficulty, select the word on the server, assign a unique ID, and return the initial state.
+- [x] Implement `GET /api/games/{game_id}` to read state and `POST /api/games/{game_id}/guess` to submit a letter to the engine. Return JSON for successes and errors.
+- [x] Use Flask's test client to play through a win and a loss. Verify status codes, field names, unchanged state after rejected requests, unknown IDs, isolation between games, and absence of the answer from active-game responses.
 
 ## Phase 3 — Browser client and behavior tests
 
