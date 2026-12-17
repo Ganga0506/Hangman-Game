@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hangman</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <script defer src="/static/app.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Hangman<span aria-hidden="true">.</span></h1>
+      <div class="controls">
+        <label for="difficulty">Difficulty
+          <select id="difficulty"><option>Easy</option><option>Medium</option><option>Hard</option></select>
+        </label>
+        <button id="new-game">New Game</button>
+      </div>
+    </header>
+    <section class="board" aria-label="Game board">
+      <div class="drawing">
+        <svg viewBox="0 0 240 210" role="img" aria-labelledby="figure-title">
+          <title id="figure-title">Hangman drawing</title>
+          <g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M28 194h145 M57 193V20h101v23 M58 52l32-32"/>
+            <g class="figure">
+              <circle data-part cx="158" cy="61" r="18" hidden/>
+              <path data-part d="M158 79v52" hidden/>
+              <path data-part d="M158 91l-25 23" hidden/>
+              <path data-part d="M158 91l25 23" hidden/>
+              <path data-part d="M158 131l-22 37" hidden/>
+              <path data-part d="M158 131l22 37" hidden/>
+            </g>
+          </g>
+        </svg>
+      </div>
+      <div class="puzzle">
+        <h2>Word pattern</h2>
+        <p id="pattern" aria-live="polite">—</p>
+        <p id="status" role="status">Choose a difficulty and start a new game.</p>
+        <dl>
+          <div><dt>Remaining guesses</dt><dd id="remaining">—</dd></div>
+          <div><dt>Guessed letters</dt><dd id="guessed">—</dd></div>
+          <div><dt>Incorrect letters</dt><dd id="incorrect">—</dd></div>
+        </dl>
+      </div>
+    </section>
+    <section aria-labelledby="letters-heading">
+      <h2 id="letters-heading">Choose a letter</h2>
+      <p class="hint">Click a letter or use your keyboard.</p>
+      <div id="letters"></div>
+    </section>
+    <p id="error" role="alert"></p>
+  </main>
+</body>
+</html>

@@ -17,10 +17,14 @@ def request_field(name):
 
 
 def create_app():
-    app = Flask(__name__, static_folder=None)
+    app = Flask(__name__)
     words = WordManager()
     games = {}
     lock = Lock()
+
+    @app.get("/")
+    def home():
+        return app.send_static_file("index.html")
 
     @app.errorhandler(HTTPException)
     def json_error(error):

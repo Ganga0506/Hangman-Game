@@ -1,0 +1,54 @@
+:root {
+  color-scheme: light;
+  font-family: "Avenir Next", "Segoe UI", sans-serif;
+  color: #263c37;
+  background: #f7f4eb;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none; }
+body { margin: 0; }
+main { max-width: 56rem; margin: auto; padding: clamp(1rem, 5vw, 4rem); }
+header, .controls { display: flex; align-items: end; gap: 1rem; flex-wrap: wrap; }
+header { justify-content: space-between; border-bottom: 2px solid; padding-bottom: 1.4rem; }
+h1, h2, p, dl, dd { margin: 0; }
+h1 { font: bold clamp(3rem, 9vw, 5.2rem)/1 Georgia, serif; letter-spacing: -.07em; }
+h1 span, .figure { color: #ac4836; }
+label, dt { font-size: .86rem; }
+label { display: grid; gap: .25rem; }
+select, button {
+  font: inherit; color: inherit; border: 1px solid #697c70;
+  border-radius: .45rem; min-height: 44px; padding: .45rem .8rem;
+  background: #fffcf5;
+}
+button:enabled, select { cursor: pointer; }
+#new-game { background: #254e42; color: white; font-weight: 650; }
+button:focus-visible, select:focus-visible { outline: 3px solid #b45c31; outline-offset: 2px; }
+button:enabled:hover { box-shadow: inset 0 0 0 2px #899f90; }
+button:disabled { opacity: .55; }
+.board {
+  display: grid; grid-template-columns: 2fr 3fr; gap: 2rem;
+  align-items: center; margin: 2rem 0; padding-bottom: 2rem; border-bottom: 1px solid #b7c0b2;
+}
+.drawing {
+  display: grid; place-items: center; border: 1px solid #c4cabc; border-radius: .65rem;
+  background: repeating-linear-gradient(#fcfaf2 0 23px, #dde4d8 23px 24px);
+}
+svg { width: 90%; max-height: 15rem; }
+.puzzle { min-width: 0; }
+h2 { font: bold 1.45rem Georgia, serif; }
+#pattern { font: bold clamp(1.2rem, 3vw, 1.85rem) monospace; margin: .7rem 0; }
+dl { display: grid; gap: .35rem; margin-top: 1rem; }
+dl div { display: grid; grid-template-columns: 9rem 1fr; align-items: baseline; }
+dd { font-weight: 650; }
+.hint { margin: .35rem 0 1rem; }
+#letters { display: grid; grid-template-columns: repeat(13, 1fr); gap: .35rem; }
+#letters button { font: bold 1rem monospace; padding: .25rem; }
+#error:not(:empty) { margin-top: 1rem; color: #8a3126; }
+@media (max-width: 44rem) {
+  #letters { grid-template-columns: repeat(7, 1fr); }
+}
+@media (max-width: 35rem) {
+  .board { grid-template-columns: 1fr; gap: 1.2rem; margin: 1.2rem 0; padding-bottom: 1.2rem; }
+  svg { height: 9rem; }
+  #letters { grid-template-columns: repeat(6, 1fr); }
+}

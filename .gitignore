@@ -25,3 +25,6 @@ htmlcov/
 
 # Instructor reference
 /cursor_transcript.md
+
+# Browser test dependencies
+node_modules/

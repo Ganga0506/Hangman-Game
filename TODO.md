@@ -17,10 +17,10 @@ This plan covers the browser game described in [Specification.md](Specification.
 
 ## Phase 3 — Browser client and behavior tests
 
-- [ ] Serve an HTML/CSS/JavaScript page with Easy, Medium, and Hard selection, a New Game button, and clickable letter buttons. Route clicks and physical keyboard guesses through the same handler.
-- [ ] Use `fetch()` for game requests. Render the server's pattern, guess history, and remaining guesses. Draw one figure part per miss, up to six.
-- [ ] Disable used letters, show request errors, and disable guessing when play ends. Show the outcome and answer. Reset the display when a new game starts.
-- [ ] Run browser tests against Flask with predictable test words. Exercise click and keyboard input, repeated input, drawing updates, both outcomes, and restarting at a different difficulty.
+- [x] Serve an HTML/CSS/JavaScript page with Easy, Medium, and Hard selection, a New Game button, and clickable letter buttons. Route clicks and physical keyboard guesses through the same handler.
+- [x] Use `fetch()` for game requests. Render the server's pattern, guess history, and remaining guesses. Draw one figure part per miss, up to six.
+- [x] Disable used letters, show request errors, and disable guessing when play ends. Show the outcome and answer. Reset the display when a new game starts.
+- [x] Run browser tests against Flask with predictable test words. Exercise click and keyboard input, repeated input, drawing updates, both outcomes, and restarting at a different difficulty.
 
 ## Phase 4 — Local setup and README
 
